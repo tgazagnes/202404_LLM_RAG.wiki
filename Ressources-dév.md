@@ -13,4 +13,6 @@ https://sachinkhandewal.medium.com/gpu-less-financial-analysis-rag-model-with-qd
 RAG Chatbot from Julien Simon HuggingFace
 https://julsimon.medium.com/building-a-retrieval-augmented-generation-rag-chatbot-with-langchain-hugging-face-and-aw-940a06853ac2
 
+Open source LLMS https://www.lemondeinformatique.fr/actualites/lire-5-moyens-faciles-pour-executer-des-llm-localement-91502.html
 
+Deployment options https://www.runpod.io/
